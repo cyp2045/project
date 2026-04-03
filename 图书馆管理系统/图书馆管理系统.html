@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图书馆管理系统</title>
+    <link href="./iconfont/iconfont.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="./styles/图书馆管理系统.css">
+</head>
+<body>
+    <div class="box">
+        <div class="header">
+            <!-- logo -->
+            <div class="left">
+                <a href="javaScript:void(0);" class="logoA" id="logoA">
+                    <i class="iconfont icon-home-filling"></i>
+                    <span>&nbsp;图书馆管理系统</span>
+                </a>
+            </div>
+            <div class="right">
+                <div class="right-nav">
+                    <i class="iconfont icon-menu">
+                        <ul class="droplist">
+                            <li><a href="./图书馆管理系统登录.html">退出系统</a></li>
+                        </ul>
+                    </i>
+                    <i class="iconfont icon-layers" id="save"></i>
+                    <i class="iconfont icon-ashbin" onclick="delAll()" id="delIcon"></i>
+                    <i class="iconfont icon-search" id="find"></i>
+                    <i class="iconfont icon-add-circle" id="add"></i>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="content-left">
+                <form action="#">
+                    <label>姓名：</label>
+                    <input type="text" class="username"/><br>
+                    <label>学号：</label>
+                    <input type="text" class="sno"/><br>
+                    <label>借阅书名：</label>
+                    <input type="text" class="book"/><br>
+                    <label>借走时间：</label>
+                    <input type="date" class="startTime"/><br>
+                    <label>归还时间：</label>
+                    <input type="date" class="endTime"/>
+                    <input type="hidden" class="currentInsertIndex" value="-1">
+                    <button id="btn">导入</button>
+                </form>
+            </div>
+            <div class="content-right">
+                <div class="content">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="color:#334155" id="checkAll">1</th>
+                                <th>姓名</th>
+                                <th>学号</th>
+                                <th>借阅书名</th>
+                                <th>借走时间</th>
+                                <th>归还时间</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./styles/图书馆管理系统.js"></script>
+</body>
+</html>

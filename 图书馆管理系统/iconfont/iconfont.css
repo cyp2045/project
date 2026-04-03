@@ -1,0 +1,87 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5139015 */
+  src: url('iconfont.woff2?t=1773455732116') format('woff2'),
+       url('iconfont.woff?t=1773455732116') format('woff'),
+       url('iconfont.ttf?t=1773455732116') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-add-circle:before {
+  content: "\e664";
+}
+
+.icon-ashbin:before {
+  content: "\e665";
+}
+
+.icon-close:before {
+  content: "\e668";
+}
+
+.icon-delete:before {
+  content: "\e66a";
+}
+
+.icon-data-view:before {
+  content: "\e66b";
+}
+
+.icon-edit:before {
+  content: "\e66e";
+}
+
+.icon-layers:before {
+  content: "\e675";
+}
+
+.icon-menu:before {
+  content: "\e677";
+}
+
+.icon-refresh:before {
+  content: "\e67b";
+}
+
+.icon-pin:before {
+  content: "\e67c";
+}
+
+.icon-search:before {
+  content: "\e67d";
+}
+
+.icon-warning:before {
+  content: "\e682";
+}
+
+.icon-arrow-up-bold:before {
+  content: "\e685";
+}
+
+.icon-arrow-down-bold:before {
+  content: "\e686";
+}
+
+.icon-map-filling:before {
+  content: "\e68c";
+}
+
+.icon-home-filling:before {
+  content: "\e68d";
+}
+
+.icon-xianghou:before {
+  content: "\10225";
+}
+
+.icon-xiangqian:before {
+  content: "\10226";
+}
+

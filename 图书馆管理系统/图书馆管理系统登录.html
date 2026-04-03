@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>后台登录</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing:border-box;
+        }
+        body{
+            background:url(./picture/bg04.jpg) no-repeat;
+            background-size:cover;
+        }
+        .box{
+            width:600px;
+            height:500px;
+            position:absolute;
+            left:50%;
+            top:50%;
+            transform:translate(-50%,-50%);
+            border-radius:10px;
+            border:2px solid rgba(255,255,255,0.2);
+            /* 磨砂质感 */
+            background-color:rgba(255,255,255,0.7);
+            box-shadow:0 8px 32px 0 rgba(31,38,135,0.67);
+        }
+        h1{
+            color:grey;
+            text-align:center;
+            margin-top:20%;
+        }
+        form,p,input{
+            margin-top:20px;
+            text-align:center;
+        }
+        input,p{
+            font-size:28px;
+            padding:4px;
+        }
+        input:last-child{
+            width:100px;
+            color:white;
+            background-color:blue;
+            font-size:25px;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>后台管理系统</h1>
+        <form action="./图书馆管理系统.html" onsubmit="return checkPwd()">
+            <p>单位：广东科贸职业学院</p>
+            <input type="password" placeholder="请输入管理员密码" id="passwd"><br>
+            <input type="submit" value="进入"></input>
+        </form>
+    </div>
+    <script src="./styles/图书馆管理系统登录.js"></script>
+</body>
+</html>
