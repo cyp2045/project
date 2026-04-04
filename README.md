@@ -8,15 +8,15 @@
 独立完成项目全流程开发，从需求分析、页面设计到代码实现，打造了一套功能完整的图书馆管理系统。
 
 # 技术栈
-前端基础：HTML5 + CSS3 + JavaScript（核心）
-布局方案：Flex 弹性布局
-工程化：VS Code 开发，Git 版本控制，GitHub 代码托管
-其他：Iconfont 图标库，前端页面交互实现
+1. **前端基础**：HTML5 + CSS3 + JavaScript（核心）
+2. **布局方案**：Flex 弹性布局
+3. **工程化**：VS Code 开发，Git 版本控制，GitHub 代码托管
+4. **其他**：Iconfont 图标库，前端页面交互实现
 
 # 项目功能
-图书管理：图书信息的增删改查、分类管理
-样式系统：统一的 CSS 样式管理
-图标管理：集成 Iconfont 图标库，优化页面视觉效果
+1. **图书管理**：图书信息的增删改查、分类管理
+2. **样式系统**：统一的 CSS 样式管理
+3. **图标管理**：集成 Iconfont 图标库，优化页面视觉效果
 
 # 项目亮点
 1.  **独立全流程开发**：从 0 到 1 完成项目，具备完整的前端开发能力
@@ -24,5 +24,5 @@
 3.  **响应式布局**：使用 Flex 弹性布局
 
 # 项目地址
-GitHub 仓库：https://github.com/cyp2045/project
-在线演示（部署 GitHub Pages 后添加）：https://cyp2045.github.io/project/
+**GitHub 仓库**：https://github.com/cyp2045/project
+**在线演示（部署 GitHub Pages 后添加）**：https://cyp2045.github.io/project/
